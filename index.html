@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Die Simpsons – Projektseite</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Eigene Stile -->
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background-color: #343a40;
+        }
+
+        .navbar-brand, .nav-link {
+            color: #ffffff !important;
+        }
+
+        .section-title {
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+
+    .card img {
+    object-fit: contain;
+    height: 250px;
+    width: 100%;
+    background-color: white; /* Optional: schöner Hintergrund */
+    }
+
+
+        footer {
+            background-color: #343a40;
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#">Die Simpsons</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                    aria-label="Navigation umschalten">
+                <span class="navbar-toggler-icon bg-light rounded"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#charaktere">Charaktere</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#episoden">Episoden</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontakt">Kontakt</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hauptbereich -->
+    <main class="container mt-4">
+
+        <!-- Abschnitt: Charaktere -->
+       <!-- Abschnitt: Charaktere -->
+<section id="charaktere">
+    <h2 class="section-title">Hauptcharaktere</h2>
+    <div class="row">
+        <!-- Homer Simpson -->
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <img src="bilder/Homer_Simpson.png" class="card-img-top" alt="Homer Simpson">
+                <div class="card-body">
+                    <h5 class="card-title">Homer Simpson</h5>
+                    <p class="card-text">
+                        Homer ist der Vater der Familie. Er arbeitet im Atomkraftwerk von Springfield und ist für seine impulsive und oft unüberlegte Art bekannt.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Marge Simpson -->
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <img src="bilder/Lisa_Simpson.png" class="card-img-top" alt="Marge Simpson">
+                <div class="card-body">
+                    <h5 class="card-title">Marge Simpson</h5>
+                    <p class="card-text">
+                        Marge ist die fürsorgliche Mutter der Familie. Sie hält die Familie zusammen, übernimmt die Hausarbeit und ist für ihre blaue Turmfrisur bekannt.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lisa Simpson -->
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <img src="bilder/Marge_Simpson.png" class="card-img-top" alt="Lisa Simpson">
+                <div class="card-body">
+                    <h5 class="card-title">Lisa Simpson</h5>
+                    <p class="card-text">
+                        Lisa ist die achtjährige Tochter. Sie ist hochintelligent, spielt Saxofon und setzt sich für Umweltschutz, Bildung und Gerechtigkeit ein.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+        <!-- Abschnitt: Episoden -->
+        <section id="episoden">
+            <h2 class="section-title">Bekannte Episoden</h2>
+            <ul class="list-group">
+                <li class="list-group-item">Marge vs. the Monorail (Staffel 4)</li>
+                <li class="list-group-item">Homer at the Bat (Staffel 3)</li>
+                <li class="list-group-item">Cape Feare (Staffel 5)</li>
+                <!-- Schüler*innen können eigene Beispiele ergänzen -->
+            </ul>
+        </section>
+
+        <!-- Abschnitt: Kontakt -->
+        <section id="kontakt">
+            <h2 class="section-title">Kontaktformular</h2>
+            <form>
+                <div class="mb-3">
+                    <label for="name" class="form-label">Name:</label>
+                    <input type="text" class="form-control" id="name" placeholder="Max Mustermann">
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">E-Mail-Adresse:</label>
+                    <input type="email" class="form-control" id="email" placeholder="max@example.com">
+                </div>
+                <div class="mb-3">
+                    <label for="nachricht" class="form-label">Nachricht:</label>
+                    <textarea class="form-control" id="nachricht" rows="3" placeholder="Ihre Nachricht..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Absenden</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Projektseite zu "Die Simpsons" – erstellt im Schulunterricht</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
